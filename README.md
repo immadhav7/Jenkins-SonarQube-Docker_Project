@@ -1,3 +1,3 @@
 First project with Jenkins-SonarQube-Docker
 
-Getting knowledge on practice
+Getting knowledge on daily practice
